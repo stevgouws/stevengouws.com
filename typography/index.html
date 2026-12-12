@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Steven Gouws - Full-stack Developer</title>
+    <meta name="description" content="Steven Gouws - Full-stack Developer" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://stevengouws.com/" />
+    <meta property="og:title" content="Steven Gouws" />
+    <meta property="og:description" content="Full-stack Developer" />
+    <meta property="og:image" content="https://stevengouws.com/open-graph-image.webp" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module">
+      import { renderPage } from "/renderPage.tsx";
+      import Typography from "/pages/typography/index.tsx";
+      renderPage(Typography);
+    </script>
+  </body>
+</html>

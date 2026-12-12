@@ -1,4 +1,5 @@
 import { HasClassName } from "../types";
+import styles from "./Section.module.css";
 
 interface SectionProps extends HasClassName {
   children: React.ReactNode;
@@ -13,17 +14,11 @@ export default function Section({
   showHrOnPrint = false,
 }: SectionProps) {
   return (
-    <section className={className}>
+    <section
+      className={`${styles.section} ${avoidPrintPageBreak ? "break-inside-avoid" : ""} ${className ?? ""}`}
+    >
       {children}
       <hr className={`my-4 ${!showHrOnPrint ? "print:hidden" : ""}`} />
-      <style jsx>
-        {`
-          section:last-child hr {
-            display: none;
-          }
-          ${avoidPrintPageBreak ? `break-inside: avoid;` : ""}
-        `}
-      </style>
     </section>
   );
 }

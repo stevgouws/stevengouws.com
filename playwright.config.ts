@@ -11,7 +11,7 @@ import { defineConfig, devices } from "@playwright/test";
  */
 const baseURL = "http://127.0.0.1:3000";
 
-module.exports = defineConfig({
+export default defineConfig({
   testDir: "./tests",
   /* Run tests in files in parallel */
   fullyParallel: true,

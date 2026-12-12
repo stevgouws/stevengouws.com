@@ -43,6 +43,7 @@ function MoreInfo() {
         onMouseLeave={() => setShowTooltip(false)}
         style={{
           fontSize: "1rem",
+          fontWeight: "normal",
           color: "red",
           cursor: "help",
           position: "absolute",

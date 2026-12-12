@@ -2,7 +2,7 @@ import Paper from "../../components/Paper";
 import Section from "../../components/Section";
 
 type HeadingLevel = Extract<
-  keyof JSX.IntrinsicElements,
+  keyof React.JSX.IntrinsicElements,
   "h1" | "h2" | "h3" | "h4" | "h5" | "h6"
 >;
 const headingLevels: HeadingLevel[] = ["h1", "h2", "h3", "h4", "h5", "h6"];

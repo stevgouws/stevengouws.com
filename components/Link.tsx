@@ -16,17 +16,9 @@ export default function Link({
       href={href}
       target={target}
       rel={target === "_blank" ? "noopener" : undefined}
-      className={`text-pink-highlight underline ${displayBlock ? "block" : ""}`}
+      className={`text-pink-highlight underline underline-offset-5 decoration-0 ${displayBlock ? "block" : ""}`}
     >
       {children}
-      <style jsx>
-        {`
-           {
-            text-underline-offset: 5px;
-            text-decoration-thickness: 0px;
-          }
-        `}
-      </style>
     </a>
   );
 }
