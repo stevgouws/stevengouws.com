@@ -1,6 +1,9 @@
 import { HasClassName } from "../types";
 
-export type ListItems = readonly (React.ReactElement | string)[];
+export type ListItems = readonly (
+  | React.ReactElement<{ children?: React.ReactNode }>
+  | string
+)[];
 
 interface ListProps extends HasClassName {
   items: ListItems;
@@ -22,7 +25,7 @@ export default function List({
         <li
           key={getKey(item)}
           className={`
-              ${noWrap ? "whitespace-no-wrap" : ""}
+              ${noWrap ? "whitespace-nowrap" : ""}
               ${styleTypeDash ? "list-none" : "list-disc"}
             `}
         >

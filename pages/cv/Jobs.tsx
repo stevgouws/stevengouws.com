@@ -7,49 +7,61 @@ export default function Jobs() {
     <>
       <Job
         company='VoxSmart Ltd'
-        position='Software Developer'
+        position='Senior Engineer'
         duration='Feb 2024 – Current'
         location='Fully remote, based in London'
         achievements={[
-          "Recommended for promotion to Senior Software Developer in my recent (Apr 2025) performance review",
-          "Lead on implementing Playwright E2E testing for our Greenfield project and provided guidance to other teams",
-          "Championed documentation and processes that would help other teams who had to interact with our services",
+          "I was promoted to Senior Developer in Jun 2025",
+          "I was one of the core engineers who built our new communications surveillance UI from scratch",
+          "I led how we approach frontend testing, set up our E2E testing structure, built lots of utilities to make component and E2E tests simpler to write, and deflaked a lot of our E2E tests as they grew",
+          "I was asked to switch teams four times in the last year to help where I was needed, across frontend and backend",
         ]}
         exampleTasks={[
-          "Lead on building a feature to bulk-upload users, imported via SFTP and S3",
-          "Implemented backend CSV data parsing and event publication using NATS",
-          "Helped convert a legacy AngularJS project to React",
-          "Implemented new Front End authentication flow using Zitadel and created tools to allow easy testing of different auth scenarios for all micro-front-ends",
-          "Proposed and lead the implementation for Mock Service Worker for use in Front End component testing which was adopted by all teams",
+          "Found some timezone bugs in our frontend, audited the whole app and fixed 15+, by centralising date handling with UTC at the boundaries and branded types for the formats",
+          "Added media support and a 24-hour-window fallback to our WhatsApp templates with Twilio, and proved to Twilio that their side was breaking our signed S3 media URLs",
+          "Swapped an auth token that was exposed on the frontend for HMAC-signed onboarding links, and added signature checks to our Twilio webhooks",
+          "Rolled out a breaking event contract change in stages, so the services could deploy in any order",
+          "Led on a feature that syncs a client's users from CSVs they drop over SFTP, using a scheduled job and NATS events across two services",
+          "Helped migrate our legacy platform from AngularJS to React, including the login and 2FA pages",
+          "Worked closely with our designers to keep our Figma UI kit and component library in sync, and pushed for designs built from reusable components",
+          "Reworked how AI agents get context in our main frontend repo, cutting our AGENTS.md from about 680 lines to 180 and loading the rest only when it's relevant",
         ]}
         techStack={[
-          "React & Redux",
+          "React & TypeScript",
           "Node & ExpressJS",
-          "TypeScript",
           "Microservices",
-          "Micro-front-ends",
-          "Event based architecture",
-          "AWS & Docker",
-          "Playwright",
-          "Vite & Vitest",
-          "React Testing Library",
-          "Tanstack Query",
-          "Storybook",
-          "Tailwind",
+          "Micro-frontends",
+          "Event-driven (NATS)",
+          "AWS (S3, SQS, SNS)",
+          "Docker",
           "PostgreSQL",
-          // "Drizzle",
-          // "MUI",
-          // "Yup",
+          "OIDC (Zitadel)",
+          "Twilio",
+          "Tanstack Query",
+          "Tailwind & shadcn",
+          "Vite & Vitest",
+          "Playwright",
+          "React Testing Library",
+          "Mock Service Worker",
+          "Storybook",
+          "GitHub Actions",
+          "Datadog",
+          "Claude Code",
         ]}
-        softSkills={["Thoughtful code reviews", "Feature spikes", "Mentoring"]}
+        softSkills={[
+          "Thoughtful code reviews",
+          "Feature spikes",
+          "Mentoring",
+          "Cross-team standards",
+        ]}
       >
         <p>
           <Link href='https://www.voxsmart.com/' target='_blank'>
             VoxSmart
           </Link>{" "}
           provides financial trade compliance monitoring. I work across the
-          stack in the Subscribe team, focussed on authentication, user
-          onboarding and data source configuration.
+          stack, mainly on our communications surveillance product and the
+          backend for WhatsApp Business capture.
         </p>
       </Job>
       <Job
@@ -62,7 +74,6 @@ export default function Jobs() {
           "Promoted to Senior Software Engineer after a year",
           "Lead on several features and took ownership of deploys and releases",
           "Introduced and became the go-to source of knowledge for Playwright E2E testing across the engineering team",
-          "Continuously reduced technical debt by refactoring and retiring various legacy features",
           "De-flaked lots of long running flaky E2E and integration tests, some due to subtle race conditions",
         ]}
         exampleTasks={[
@@ -78,7 +89,6 @@ export default function Jobs() {
           </>,
           "Specced out the db architecture for adding the concept of teams and team-stats for our users",
           "Converted our backend from Common JS to ESM to remove build step and speed up the testing feedback-loop",
-          "Wrote various scripts to compile data to spreadsheets",
           <>
             Built data charts using VictoryCharts
             <List
@@ -101,11 +111,8 @@ export default function Jobs() {
             />
           </>,
           "Developed new features and robust, accessible UI components in React and React Native",
-          "Aligned with the design team to ensure we have consistency between our design system and component library in Figma and in code",
           "Wrote NodeJS apis, implemented pubsub events and scheduled jobs with Firebase & GCP",
-          "Wrote Firestore data migrations",
           "Implemented push-notifications using React Native and Firebase Messaging",
-          "Set up consistent linting and code formatting across all our projects",
         ]}
         techStack={[
           "React & Redux",
@@ -126,22 +133,17 @@ export default function Jobs() {
         softSkills={[
           "Line management",
           "Mentoring",
-          "Code reviews",
-          "Feature spikes",
-          "Presentations",
-          "Pair programming",
           "Interviewing",
-          "Agile",
+          "Presentations",
+          "Feature spikes",
         ]}
       >
         <p>
-          Fika was a startup where we taught skills to avoid burnout and tried
-          to improve peoples lives by increasing their effectiveness and
-          resilience. I worked across the stack using JavaScript in our NextJS
-          Web App, React Native based iOS & Android apps and NodeJS based
-          Firebase backend.
+          Fika was a startup that taught people skills to avoid burnout. I
+          worked across the stack on our NextJS web app, React Native iOS and
+          Android apps, and Node/Firebase backend. Fika went into liquidation in
+          Feb 2024.
         </p>
-        <p> Unfortunately Fika was Liquidated in Feb 2024.</p>
       </Job>
       <Job
         showHrOnPrint
@@ -150,27 +152,13 @@ export default function Jobs() {
         duration='March 2019 – May 2021'
         location='London'
         achievements={[
-          "Learned and started contributing quickly even though it was a mostly unfamiliar tech-stack",
           "Reduced unaddressed technical debt by refactoring a lot of legacy AngularJS code and improving documentation",
-          "Increased test coverage for untested parts of the application",
           "Surfaced and fixed a nasty bug in the general error handling strategy that caused a lot of user-facing errors to go unnoticed",
         ]}
         exampleTasks={[
-          "Worked out and implemented a strategy to modularise Selenium tests for easy re-use so that you can compose tests bundles out of existing tests",
-          "Implemented Stripe Card integration to support SCA-2 ",
+          "Worked out a way to modularise our Selenium tests, so we could compose test bundles out of existing ones",
+          "Implemented Stripe Card integration to support SCA-2",
           "Implemented dynamic pricing for ticket insurance depending on total ticket prices",
-          "Developed new features and robust UI components in React and AngularJS",
-          <>
-            Designed and created{" "}
-            <Link
-              href='https://user-images.githubusercontent.com/13498291/57140095-dbbf5f80-6dae-11e9-970a-923e819a8eca.png'
-              target='_blank'
-            >
-              mock-ups
-            </Link>{" "}
-            (left side) for Special Offer and other info indicators for our
-            event calendar.
-          </>,
         ]}
         techStack={[
           "React & Redux",
@@ -182,30 +170,14 @@ export default function Jobs() {
           "Selenium",
           "NodeJS",
           "Less",
-          "Python & Pytest",
           "Django",
         ]}
       >
         <p>
-          I worked mainly on the Front-End of our White-label product for
-          selling event and theatre tickets. We ran the White-label under our
-          own{" "}
-          <Link href='https://www.fromtheboxoffice.com/' target='_blank'>
-            From The Box Office
-          </Link>{" "}
-          brand where we sold directly to an average of about 500,000 unique
-          monthly visitors.
-        </p>
-        <p>
-          We also had clients who used our product (or parts thereof) under
-          their brands. For example,{" "}
-          <Link
-            href='https://theatre.ticketmaster.co.uk/book/1F1W0-tina-the-tina-turner-musical/'
-            target='_blank'
-          >
-            Ticketmaster
-          </Link>{" "}
-          who used our Booking App and Checkout for theatre shows.
+          I worked mainly on the frontend of our white-label theatre and event
+          ticketing product. We sold through our own brand, From The Box Office,
+          to about 500,000 visitors a month, and clients like Ticketmaster used
+          our booking app and checkout for theatre shows.
         </p>
       </Job>
       <Job
@@ -217,45 +189,34 @@ export default function Jobs() {
         achievements={[
           "Promoted from Junior to Intermediate after just over a year",
           'Received the "most improved developer" award in April 2017',
-          "As Intermediate I oversaw and partly managed and helped guide the development of two Junior Developers",
         ]}
         exampleTasks={[
           "Built a component library with Vue for our main app",
-          "Updated codebase from Vue 1 to Vue 2 and Vuex 1 to Vuex 3",
-          "Rebuilt Web Sockets from scratch using Node for real-time communication between agents",
-          "Implemented a large redesign on an app-wide level",
-          "Conducted code reviews for Juniors",
+          "Built real-time communication using Node Web Sockets",
           <>
-            Designed and implemented a{" "}
+            Designed and implemented {" "}
             <Link
               href='https://drive.google.com/open?id=1-cA2iYg0FC9HHma9PgHykmBVjRCMY9qj'
               target='_blank'
             >
-              Transaction Status component
+              Transaction Status
             </Link>
           </>,
         ]}
         techStack={[
           "VueJS",
           "Laravel (PHP)",
-          "JavaScript (ES5, ES6)",
-          "HTML, CSS & Stylus",
           "NodeJS",
           "SQL Server",
-          "Git",
-          "Linux (Ubuntu)",
           "Redis",
-          "Docker",
           "Electron",
-          "Nginx",
           "Web Sockets",
         ]}
       >
         <p>
-          At Ebit, we developed web applications and also one mobile app. Our
+          We developed web applications and a mobile app. Our
           main application was call-centre dialling software for debt collection
-          on behalf of companies and also the South African government tax
-          service.
+          on behalf of the South African tax service.
         </p>
       </Job>
       <Job

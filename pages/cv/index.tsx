@@ -34,14 +34,7 @@ export default function CV() {
 function Heading() {
   return (
     <div className='mb-4 items-baseline lg:flex lg:mb-0 print:flex print:mb-0'>
-      <h2 className='mb-0 lg:mb-4 print:mb-4'>Steven Gouws</h2>
-      <style jsx>
-        {`
-          h2 {
-            font-size: 2.25rem;
-          }
-        `}
-      </style>
+      <h2 className='text-[2.25rem] mb-0 lg:mb-4 print:mb-4'>Steven Gouws</h2>
     </div>
   );
 }
@@ -53,6 +46,11 @@ function Introduction() {
         I'm a friendly, self-sufficient Software Engineer with{" "}
         {numberOfYearsExperience} years commercial experience in shipping code
         to users and working in cross-functional teams.
+      </p>
+      <p>
+        These days I write most of my code with Claude Code, running two or three
+        sessions in parallel and reviewing everything it writes, so more of my
+        time goes into design and review.
       </p>
       <p className='mb-0'>
         I'm always keen to learn and grow my skills. I get a kick out of it

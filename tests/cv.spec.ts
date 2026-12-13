@@ -25,30 +25,4 @@ test.describe("given that I visit the CV page", async () => {
     ).toBeVisible();
     await newPage.close();
   });
-
-  test('given I click on "From The Box Office" it should open https://www.fromtheboxoffice.com/ in a new tab', async ({
-    page,
-  }) => {
-    const newPagePromise = page.waitForEvent("popup");
-    await page.getByRole("link", { name: "From The Box Office" }).click();
-    const newPage = await newPagePromise;
-    await expect(newPage).toHaveURL("https://www.fromtheboxoffice.com/");
-    await expect(
-      newPage.getByText("From The Box Office").first()
-    ).toBeVisible();
-    await newPage.close();
-  });
-
-  test('given I click on "Ticketmaster" it should open https://theatre.ticketmaster.co.uk/book/1F1W0-tina-the-tina-turner-musical/ in a new tab', async ({
-    page,
-  }) => {
-    const newPagePromise = page.waitForEvent("popup");
-    await page.getByRole("link", { name: "Ticketmaster" }).click();
-    const newPage = await newPagePromise;
-    await expect(newPage).toHaveURL(
-      "https://theatre.ticketmaster.co.uk/book/1F1W0-tina-the-tina-turner-musical/"
-    );
-    await expect(newPage.getByText("Choose a date").first()).toBeVisible();
-    await newPage.close();
-  });
 });

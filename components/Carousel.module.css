@@ -1,0 +1,45 @@
+.inner {
+  display: flex;
+  overflow: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+
+.navButton {
+  padding: 1rem;
+}
+
+.navButtonLeft {
+  padding-left: 0.75rem;
+}
+
+.navButtonRight {
+  padding-right: 0.75rem;
+}
+
+.navButton img {
+  width: 20px;
+  max-width: none;
+}
+
+@media (max-width: 640px) {
+  .navButton img {
+    width: 10px;
+  }
+}
+
+.bar {
+  width: 0.75rem;
+  height: 0.5rem;
+  cursor: pointer;
+  transition: height 0.5s ease;
+  --radius: 2px;
+  border-top-left-radius: var(--radius);
+  border-top-right-radius: var(--radius);
+}
+
+.active {
+  height: 1.5rem;
+  background-color: var(--teal-highlight);
+  border: 3px solid var(--blue-dark);
+}

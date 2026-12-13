@@ -11,8 +11,18 @@ import { defineConfig, devices } from "@playwright/test";
  */
 const baseURL = "http://127.0.0.1:3000";
 
-module.exports = defineConfig({
+export default defineConfig({
   testDir: "./tests",
+  expect: {
+    toHaveScreenshot: {
+      /**
+       * Absorbs text anti-aliasing that varies between runs of the same build.
+       * A ratio rather than a pixel count, so the tall CV page gets more leeway
+       * than the landing page.
+       */
+      maxDiffPixelRatio: 0.0005,
+    },
+  },
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
@@ -23,7 +33,7 @@ module.exports = defineConfig({
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: "html",
   webServer: {
-    command: "npm run start",
+    command: "pnpm start",
     reuseExistingServer: !process.env.CI,
     url: baseURL,
   },

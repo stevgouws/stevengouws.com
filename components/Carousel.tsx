@@ -1,9 +1,7 @@
 import React, { useRef, useState } from "react";
 import useSound from "use-sound";
-import swipeMp3 from "../public/sounds/swipe.mp3";
-import swipeBackMp3 from "../public/sounds/swipe-back.mp3";
-import shrpMp3 from "../public/sounds/shrp.mp3";
 import { HasClassName } from "../types";
+import styles from "./Carousel.module.css";
 
 interface CarouselProps extends HasClassName {
   children: React.ReactElement[];
@@ -12,9 +10,9 @@ interface CarouselProps extends HasClassName {
 export default function Carousel({ children, className = "" }: CarouselProps) {
   const [currentSlideIndex, setCurrentSlideIndex] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
-  const [playSwipe] = useSound(swipeMp3);
-  const [playSwipeBack] = useSound(swipeBackMp3);
-  const [playSwipeFast] = useSound(shrpMp3);
+  const [playSwipe] = useSound("/sounds/swipe.mp3");
+  const [playSwipeBack] = useSound("/sounds/swipe-back.mp3");
+  const [playSwipeFast] = useSound("/sounds/shrp.mp3");
 
   function scrollToSlide(index: number) {
     if (!containerRef.current) return;
@@ -50,7 +48,7 @@ export default function Carousel({ children, className = "" }: CarouselProps) {
           onClick={goToPrevious}
           hide={currentSlideIndex === 0}
         />
-        <div className="carousel-inner" ref={containerRef}>
+        <div className={styles.inner} ref={containerRef}>
           {children}
         </div>
         <NavButton
@@ -64,17 +62,6 @@ export default function Carousel({ children, className = "" }: CarouselProps) {
         currentSlideIndex={currentSlideIndex}
         scrollToSlide={scrollToSlide}
       />
-
-      <style jsx>
-        {`
-          .carousel-inner {
-            display: flex;
-            overflow: hidden;
-            scroll-snap-type: x mandatory;
-            scroll-behavior: smooth;
-          }
-        `}
-      </style>
     </div>
   );
 }
@@ -88,7 +75,9 @@ type NavButtonProps = {
 function NavButton({ onClick, hide, direction }: NavButtonProps) {
   return (
     <button
-      className={`flex items-center hover:opacity-75 justify-center ${
+      className={`${styles.navButton} ${
+        direction === "left" ? styles.navButtonLeft : styles.navButtonRight
+      } flex items-center hover:opacity-75 justify-center ${
         hide ? "invisible" : ""
       }`}
       aria-hidden
@@ -98,25 +87,7 @@ function NavButton({ onClick, hide, direction }: NavButtonProps) {
       // all shown at once
       onClick={onClick}
     >
-      <img src={`./arrow-${direction}.webp`} />
-      <style jsx>
-        {`
-          button {
-            padding: 1rem;
-            padding-${direction}: 0.75rem;
-          }
-
-          img {
-            width: 20px;
-            max-width: none;
-          }
-          @media (max-width: 640px) {
-            img {
-              width: 10px;
-            }
-          }
-        `}
-      </style>
+      <img src={`/arrow-${direction}.webp`} />
     </button>
   );
 }
@@ -138,32 +109,13 @@ function ProgressIndicator({
         {new Array(count).fill(undefined).map((_, index) => (
           <div
             key={index}
-            className={`bar mx-1 bg-blue-dark ${
-              index === currentSlideIndex ? "active" : ""
+            className={`${styles.bar} mx-1 bg-blue-dark ${
+              index === currentSlideIndex ? styles.active : ""
             }`}
             onClick={() => scrollToSlide(index)}
           ></div>
         ))}
       </div>
-      <style jsx>
-        {`
-          .bar {
-            width: 0.75rem;
-            height: 0.5rem;
-            cursor: pointer;
-            transition: height 0.5s ease;
-            --radius: 2px;
-            border-top-left-radius: var(--radius);
-            border-top-right-radius: var(--radius);
-          }
-
-          .active {
-            height: 1.5rem;
-            background-color: var(--teal-highlight);
-            border: 3px solid var(--blue-dark);
-          }
-        `}
-      </style>
     </div>
   );
 }

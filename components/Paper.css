@@ -1,0 +1,15 @@
+@media screen {
+  html {
+    padding-top: 56px;
+    background: hsl(189 86% 75% / 1);
+    height: 200%;
+  }
+  body {
+    overflow: scroll;
+  }
+}
+@media screen and (max-width: 768px) {
+  html {
+    padding: 16px 8px 16px 8px;
+  }
+}

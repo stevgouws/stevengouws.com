@@ -1,0 +1,4 @@
+minimumReleaseAge: 20160
+# Remove after 2026-12-14T19:39Z, when minimatch 11.0.10 turns two weeks old.
+minimumReleaseAgeExclude:
+  - minimatch@11.0.10

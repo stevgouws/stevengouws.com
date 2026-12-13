@@ -1,5 +1,6 @@
 import React from "react";
 import { HasClassName } from "../types";
+import styles from "./Button.module.css";
 
 interface ButtonProps extends HasClassName {
   children: string;
@@ -14,17 +15,9 @@ export default function Button({
   return (
     <button
       onClick={onClick}
-      className={`bg-teal-highlight hover:opacity-75 text-blue-dark uppercase font-sansAlt font-semibold py-3 px-8 rounded-full ${className}`}
+      className={`${styles.button} bg-teal-highlight hover:opacity-75 text-blue-dark uppercase font-sans font-semibold py-3 px-8 rounded-full ${className}`}
     >
       {children}
-
-      <style jsx>
-        {`
-          button:hover {
-            box-shadow: var(--outline-box-shadow);
-          }
-        `}
-      </style>
     </button>
   );
 }
