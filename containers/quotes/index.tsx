@@ -11,7 +11,7 @@ import {
 export default function Quotes() {
   return (
     <section className="max-w-full md:max-w-3xl">
-      <h3 className="text-gray-900 font-sansAlt font-bold text-center pb-4 px-8 m-0">
+      <h3 className="text-gray-900 font-bold text-center pb-4 px-8 m-0">
         Kind words from colleagues
         <MoreInfo />
       </h3>

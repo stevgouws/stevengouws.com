@@ -13,7 +13,7 @@ export default function Home() {
         <section className="max-w-3xl pt-12 pb-16 md:pt-16 md:pb-24 xl:py-48 px-8 md:px-24 box-border relative">
           <div className="flex items-baseline flex-col print:flex-row">
             <ProfilePic className="mb-12" />
-            <h1 className="text-5xl mb-0 leading-none font-sansAlt font-bold">
+            <h1 className="text-5xl mb-0 leading-none font-bold">
               Steven Gouws
             </h1>
             <h2 className="text-3xl font-normal">Full-stack developer</h2>

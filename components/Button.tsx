@@ -15,7 +15,7 @@ export default function Button({
   return (
     <button
       onClick={onClick}
-      className={`${styles.button} bg-teal-highlight hover:opacity-75 text-blue-dark uppercase font-sansAlt font-semibold py-3 px-8 rounded-full ${className}`}
+      className={`${styles.button} bg-teal-highlight hover:opacity-75 text-blue-dark uppercase font-sans font-semibold py-3 px-8 rounded-full ${className}`}
     >
       {children}
     </button>

@@ -13,7 +13,7 @@
   --color-gray-700: #4a5568;
   --color-gray-800: #2d3748;
   --color-gray-900: #1a202c;
-  --color-gray-text: #68778d;
+  --color-gray-text: #4a5568;
   --color-teal-highlight: #79e6e5;
   --color-teal-highlightLight: #d4f7f7;
   --color-blue-dark: #151c30;
@@ -30,8 +30,8 @@
   --text-4xl: 3rem;
   --text-5xl: 4rem;
 
-  --font-sans: "Open Sans", "Clear Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-sansAlt: Montserrat, "Open Sans", "Clear Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-sans: "Source Sans 3", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
 
   --radius-sm: 0.125rem;
 
@@ -92,7 +92,7 @@
   h4,
   h5,
   h6 {
-    @apply font-semibold text-gray-700;
+    @apply font-serif font-semibold text-gray-800;
   }
 
   h1,
