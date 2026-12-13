@@ -11,21 +11,20 @@ export default function Jobs() {
         duration='Feb 2024 – Current'
         location='Fully remote, based in London'
         achievements={[
-          'I was promoted to Senior Developer in Jun 2025, after an "Exceeds Expectations" review',
+          "I was promoted to Senior Developer in Jun 2025",
           "I was one of the core engineers who built our new communications surveillance UI from scratch",
           "I led how we approach frontend testing, set up our E2E testing structure, built lots of utilities to make component and E2E tests simpler to write, and deflaked a lot of our E2E tests as they grew",
-          "I switched between two teams four times in the last year to help out where I was needed, across frontend and backend",
+          "I was asked to switch teams four times in the last year to help where I was needed, across frontend and backend",
         ]}
         exampleTasks={[
-          "Found a few timezone bugs where we were sending the wrong dates to our APIs, so I audited the whole app and turned up 10+. To fix them all, I centralised our date handling, converted dates to UTC strings at the boundaries and used branded types to tell the different date string formats apart",
-          "Added image, video and document support to our WhatsApp template messages with Twilio, and made messages sent outside WhatsApp's 24-hour window fall back to a template instead of failing",
-          "Tracked down why WhatsApp media kept failing to download. Twilio was adding extra query params to our signed S3 URLs, which broke the signature. I proved it to them with logs, then worked around it by encoding the file path into the URL instead",
+          "Found some timezone bugs in our frontend, audited the whole app and fixed 15+, by centralising date handling with UTC at the boundaries and branded types for the formats",
+          "Added media support and a 24-hour-window fallback to our WhatsApp templates with Twilio, and proved to Twilio that their side was breaking our signed S3 media URLs",
           "Swapped an auth token that was exposed on the frontend for HMAC-signed onboarding links, and added signature checks to our Twilio webhooks",
           "Rolled out a breaking event contract change in stages, so the services could deploy in any order",
-          "Led on a feature that syncs a client's users from a CSV they drop over SFTP. A scheduled job kicks off the sync over NATS, and another service validates the CSV from S3 and adds or updates the users",
-          "Fixed the UI freezing for up to 5 seconds for clients with lots of data, mainly by swapping an expensive deep comparison for a key lookup and memoising the heavy parts",
-          "Helped migrate our legacy platform from AngularJS to React, including moving the login and 2FA pages from static server-rendered pages to React",
-          "Reworked how AI agents get context in our main frontend repo: audited our AGENTS.md, cut it from about 680 lines to 180, and moved the rest into folder-level files and path-scoped rules that only load when an agent works on matching code",
+          "Led on a feature that syncs a client's users from CSVs they drop over SFTP, using a scheduled job and NATS events across two services",
+          "Helped migrate our legacy platform from AngularJS to React, including the login and 2FA pages",
+          "Worked closely with our designers to keep our Figma UI kit and component library in sync, and pushed for designs built from reusable components",
+          "Reworked how AI agents get context in our main frontend repo, cutting our AGENTS.md from about 680 lines to 180 and loading the rest only when it's relevant",
         ]}
         techStack={[
           "React & TypeScript",
@@ -112,7 +111,6 @@ export default function Jobs() {
             />
           </>,
           "Developed new features and robust, accessible UI components in React and React Native",
-          "Aligned with the design team to ensure we have consistency between our design system and component library in Figma and in code",
           "Wrote NodeJS apis, implemented pubsub events and scheduled jobs with Firebase & GCP",
           "Implemented push-notifications using React Native and Firebase Messaging",
         ]}
@@ -158,7 +156,7 @@ export default function Jobs() {
           "Surfaced and fixed a nasty bug in the general error handling strategy that caused a lot of user-facing errors to go unnoticed",
         ]}
         exampleTasks={[
-          "Worked out and implemented a strategy to modularise Selenium tests for easy re-use so that you can compose tests bundles out of existing tests",
+          "Worked out a way to modularise our Selenium tests, so we could compose test bundles out of existing ones",
           "Implemented Stripe Card integration to support SCA-2",
           "Implemented dynamic pricing for ticket insurance depending on total ticket prices",
         ]}
