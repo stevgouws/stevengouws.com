@@ -200,25 +200,10 @@ export default function Jobs() {
         ]}
       >
         <p>
-          I worked mainly on the Front-End of our White-label product for
-          selling event and theatre tickets. We ran the White-label under our
-          own{" "}
-          <Link href='https://www.fromtheboxoffice.com/' target='_blank'>
-            From The Box Office
-          </Link>{" "}
-          brand where we sold directly to an average of about 500,000 unique
-          monthly visitors.
-        </p>
-        <p>
-          We also had clients who used our product (or parts thereof) under
-          their brands. For example,{" "}
-          <Link
-            href='https://theatre.ticketmaster.co.uk/book/1F1W0-tina-the-tina-turner-musical/'
-            target='_blank'
-          >
-            Ticketmaster
-          </Link>{" "}
-          who used our Booking App and Checkout for theatre shows.
+          I worked mainly on the frontend of our white-label theatre and event
+          ticketing product. We sold through our own brand, From The Box Office,
+          to about 500,000 visitors a month, and clients like Ticketmaster used
+          our booking app and checkout for theatre shows.
         </p>
       </Job>
       <Job
@@ -230,45 +215,34 @@ export default function Jobs() {
         achievements={[
           "Promoted from Junior to Intermediate after just over a year",
           'Received the "most improved developer" award in April 2017',
-          "As Intermediate I oversaw and partly managed and helped guide the development of two Junior Developers",
         ]}
         exampleTasks={[
           "Built a component library with Vue for our main app",
-          "Updated codebase from Vue 1 to Vue 2 and Vuex 1 to Vuex 3",
-          "Rebuilt Web Sockets from scratch using Node for real-time communication between agents",
-          "Implemented a large redesign on an app-wide level",
-          "Conducted code reviews for Juniors",
+          "Built real-time communication using Node Web Sockets",
           <>
-            Designed and implemented a{" "}
+            Designed and implemented {" "}
             <Link
               href='https://drive.google.com/open?id=1-cA2iYg0FC9HHma9PgHykmBVjRCMY9qj'
               target='_blank'
             >
-              Transaction Status component
+              Transaction Status
             </Link>
           </>,
         ]}
         techStack={[
           "VueJS",
           "Laravel (PHP)",
-          "JavaScript (ES5, ES6)",
-          "HTML, CSS & Stylus",
           "NodeJS",
           "SQL Server",
-          "Git",
-          "Linux (Ubuntu)",
           "Redis",
-          "Docker",
           "Electron",
-          "Nginx",
           "Web Sockets",
         ]}
       >
         <p>
-          At Ebit, we developed web applications and also one mobile app. Our
+          We developed web applications and a mobile app. Our
           main application was call-centre dialling software for debt collection
-          on behalf of companies and also the South African government tax
-          service.
+          on behalf of the South African tax service.
         </p>
       </Job>
       <Job
