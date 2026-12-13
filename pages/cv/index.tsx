@@ -47,6 +47,11 @@ function Introduction() {
         {numberOfYearsExperience} years commercial experience in shipping code
         to users and working in cross-functional teams.
       </p>
+      <p>
+        These days I write most of my code with Claude Code, running two or three
+        sessions in parallel and reviewing everything it writes, so more of my
+        time goes into design and review.
+      </p>
       <p className='mb-0'>
         I'm always keen to learn and grow my skills. I get a kick out of it
         every single time I learn a shorter, cleaner, faster or more

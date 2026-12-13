@@ -25,6 +25,7 @@ export default function Jobs() {
           "Led on a feature that syncs a client's users from a CSV they drop over SFTP. A scheduled job kicks off the sync over NATS, and another service validates the CSV from S3 and adds or updates the users",
           "Fixed the UI freezing for up to 5 seconds for clients with lots of data, mainly by swapping an expensive deep comparison for a key lookup and memoising the heavy parts",
           "Helped migrate our legacy platform from AngularJS to React, including moving the login and 2FA pages from static server-rendered pages to React",
+          "Reworked how AI agents get context in our main frontend repo: audited our AGENTS.md, cut it from about 680 lines to 180, and moved the rest into folder-level files and path-scoped rules that only load when an agent works on matching code",
         ]}
         techStack={[
           "React & TypeScript",
@@ -46,6 +47,7 @@ export default function Jobs() {
           "Storybook",
           "GitHub Actions",
           "Datadog",
+          "Claude Code",
         ]}
         softSkills={[
           "Thoughtful code reviews",
