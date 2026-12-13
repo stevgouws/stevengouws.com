@@ -7,49 +7,56 @@ export default function Jobs() {
     <>
       <Job
         company='VoxSmart Ltd'
-        position='Software Developer'
+        position='Senior Engineer'
         duration='Feb 2024 – Current'
         location='Fully remote, based in London'
         achievements={[
-          "Recommended for promotion to Senior Software Developer in my recent (Apr 2025) performance review",
-          "Lead on implementing Playwright E2E testing for our Greenfield project and provided guidance to other teams",
-          "Championed documentation and processes that would help other teams who had to interact with our services",
+          'I was promoted to Senior Developer in Jun 2025, after an "Exceeds Expectations" review',
+          "I was one of the core engineers who built our new communications surveillance UI from scratch",
+          "I led how we approach frontend testing, set up our E2E testing structure, built lots of utilities to make component and E2E tests simpler to write, and deflaked a lot of our E2E tests as they grew",
+          "I switched between two teams four times in the last year to help out where I was needed, across frontend and backend",
         ]}
         exampleTasks={[
-          "Lead on building a feature to bulk-upload users, imported via SFTP and S3",
-          "Implemented backend CSV data parsing and event publication using NATS",
-          "Helped convert a legacy AngularJS project to React",
-          "Implemented new Front End authentication flow using Zitadel and created tools to allow easy testing of different auth scenarios for all micro-front-ends",
-          "Proposed and lead the implementation for Mock Service Worker for use in Front End component testing which was adopted by all teams",
+          "Found a few timezone bugs where we were sending the wrong dates to our APIs, so I audited the whole app and turned up 10+. To fix them all, I centralised our date handling, converted dates to UTC strings at the boundaries and used branded types to tell the different date string formats apart",
+          "Added image, video and document support to our WhatsApp template messages with Twilio, and made messages sent outside WhatsApp's 24-hour window fall back to a template instead of failing",
+          "Tracked down why WhatsApp media kept failing to download. Twilio was adding extra query params to our signed S3 URLs, which broke the signature. I proved it to them with logs, then worked around it by encoding the file path into the URL instead",
+          "Swapped an auth token that was exposed on the frontend for HMAC-signed onboarding links, and added signature checks to our Twilio webhooks",
+          "Rolled out a breaking event contract change in stages, so the services could deploy in any order",
+          "Led on a feature that syncs a client's users from a CSV they drop over SFTP. A scheduled job kicks off the sync over NATS, and another service validates the CSV from S3 and adds or updates the users",
+          "Fixed the UI freezing for up to 5 seconds for clients with lots of data, mainly by swapping an expensive deep comparison for a key lookup and memoising the heavy parts",
         ]}
         techStack={[
-          "React & Redux",
+          "React & TypeScript",
           "Node & ExpressJS",
-          "TypeScript",
           "Microservices",
           "Micro-front-ends",
           "Event based architecture",
-          "AWS & Docker",
-          "Playwright",
-          "Vite & Vitest",
-          "React Testing Library",
-          "Tanstack Query",
-          "Storybook",
-          "Tailwind",
+          "AWS (SQS, SNS, S3)",
+          "Docker & Kubernetes",
           "PostgreSQL",
-          // "Drizzle",
-          // "MUI",
-          // "Yup",
+          "Twilio",
+          "Tanstack Query",
+          "Tailwind & shadcn",
+          "Vite & Vitest",
+          "Playwright",
+          "Mock Service Worker",
+          "React Testing Library",
+          "Storybook",
         ]}
-        softSkills={["Thoughtful code reviews", "Feature spikes", "Mentoring"]}
+        softSkills={[
+          "Thoughtful code reviews",
+          "Feature spikes",
+          "Mentoring",
+          "Cross-team standards",
+        ]}
       >
         <p>
           <Link href='https://www.voxsmart.com/' target='_blank'>
             VoxSmart
           </Link>{" "}
           provides financial trade compliance monitoring. I work across the
-          stack in the Subscribe team, focussed on authentication, user
-          onboarding and data source configuration.
+          stack, mainly on our communications surveillance product and the
+          backend for WhatsApp Business capture.
         </p>
       </Job>
       <Job
