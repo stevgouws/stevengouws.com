@@ -16,7 +16,7 @@ export default function Link({
       href={href}
       target={target}
       rel={target === "_blank" ? "noopener" : undefined}
-      className={`text-pink-highlight underline underline-offset-5 decoration-0 ${displayBlock ? "block" : ""}`}
+      className={`text-pink-highlight underline underline-offset-5 decoration-1 ${displayBlock ? "block" : ""}`}
     >
       {children}
     </a>
