@@ -75,7 +75,6 @@ export default function Jobs() {
           "Promoted to Senior Software Engineer after a year",
           "Lead on several features and took ownership of deploys and releases",
           "Introduced and became the go-to source of knowledge for Playwright E2E testing across the engineering team",
-          "Continuously reduced technical debt by refactoring and retiring various legacy features",
           "De-flaked lots of long running flaky E2E and integration tests, some due to subtle race conditions",
         ]}
         exampleTasks={[
@@ -91,7 +90,6 @@ export default function Jobs() {
           </>,
           "Specced out the db architecture for adding the concept of teams and team-stats for our users",
           "Converted our backend from Common JS to ESM to remove build step and speed up the testing feedback-loop",
-          "Wrote various scripts to compile data to spreadsheets",
           <>
             Built data charts using VictoryCharts
             <List
@@ -116,9 +114,7 @@ export default function Jobs() {
           "Developed new features and robust, accessible UI components in React and React Native",
           "Aligned with the design team to ensure we have consistency between our design system and component library in Figma and in code",
           "Wrote NodeJS apis, implemented pubsub events and scheduled jobs with Firebase & GCP",
-          "Wrote Firestore data migrations",
           "Implemented push-notifications using React Native and Firebase Messaging",
-          "Set up consistent linting and code formatting across all our projects",
         ]}
         techStack={[
           "React & Redux",
@@ -139,22 +135,17 @@ export default function Jobs() {
         softSkills={[
           "Line management",
           "Mentoring",
-          "Code reviews",
-          "Feature spikes",
-          "Presentations",
-          "Pair programming",
           "Interviewing",
-          "Agile",
+          "Presentations",
+          "Feature spikes",
         ]}
       >
         <p>
-          Fika was a startup where we taught skills to avoid burnout and tried
-          to improve peoples lives by increasing their effectiveness and
-          resilience. I worked across the stack using JavaScript in our NextJS
-          Web App, React Native based iOS & Android apps and NodeJS based
-          Firebase backend.
+          Fika was a startup that taught people skills to avoid burnout. I
+          worked across the stack on our NextJS web app, React Native iOS and
+          Android apps, and Node/Firebase backend. Fika went into liquidation in
+          Feb 2024.
         </p>
-        <p> Unfortunately Fika was Liquidated in Feb 2024.</p>
       </Job>
       <Job
         showHrOnPrint
@@ -163,27 +154,13 @@ export default function Jobs() {
         duration='March 2019 – May 2021'
         location='London'
         achievements={[
-          "Learned and started contributing quickly even though it was a mostly unfamiliar tech-stack",
           "Reduced unaddressed technical debt by refactoring a lot of legacy AngularJS code and improving documentation",
-          "Increased test coverage for untested parts of the application",
           "Surfaced and fixed a nasty bug in the general error handling strategy that caused a lot of user-facing errors to go unnoticed",
         ]}
         exampleTasks={[
           "Worked out and implemented a strategy to modularise Selenium tests for easy re-use so that you can compose tests bundles out of existing tests",
-          "Implemented Stripe Card integration to support SCA-2 ",
+          "Implemented Stripe Card integration to support SCA-2",
           "Implemented dynamic pricing for ticket insurance depending on total ticket prices",
-          "Developed new features and robust UI components in React and AngularJS",
-          <>
-            Designed and created{" "}
-            <Link
-              href='https://user-images.githubusercontent.com/13498291/57140095-dbbf5f80-6dae-11e9-970a-923e819a8eca.png'
-              target='_blank'
-            >
-              mock-ups
-            </Link>{" "}
-            (left side) for Special Offer and other info indicators for our
-            event calendar.
-          </>,
         ]}
         techStack={[
           "React & Redux",
@@ -195,7 +172,6 @@ export default function Jobs() {
           "Selenium",
           "NodeJS",
           "Less",
-          "Python & Pytest",
           "Django",
         ]}
       >
