@@ -31,7 +31,7 @@ export default function Jobs() {
           "Node & ExpressJS",
           "Microservices",
           "Micro-frontends",
-          "Event-driven (NATS, SQS)",
+          "Event-driven (NATS)",
           "AWS (S3, SQS, SNS)",
           "Docker",
           "PostgreSQL",

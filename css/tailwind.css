@@ -58,6 +58,11 @@
     cursor: pointer;
   }
 
+  html {
+    /* 17px by default, but still follows the reader's browser font size setting. */
+    font-size: 106.25%;
+  }
+
   body {
     @apply font-sans text-gray-text antialiased p-0 m-0;
   }
