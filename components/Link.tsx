@@ -19,9 +19,22 @@ export default function Link({
       rel={opensInNewTab ? "noopener" : undefined}
       className={`text-pink-highlight underline underline-offset-5 decoration-1 ${displayBlock ? "block" : ""}`}
     >
-      {children}
-      {opensInNewTab && <ExternalLinkIndicator />}
+      {opensInNewTab ? <ExternalLinkText text={children} /> : children}
     </a>
+  );
+}
+
+/** Keeps the indicator on the same line as the link's last word. */
+function ExternalLinkText({ text }: { text: string }) {
+  const lastWordStart = text.lastIndexOf(" ") + 1;
+  return (
+    <>
+      {text.slice(0, lastWordStart)}
+      <span className="whitespace-nowrap">
+        {text.slice(lastWordStart)}
+        <ExternalLinkIndicator />
+      </span>
+    </>
   );
 }
 
