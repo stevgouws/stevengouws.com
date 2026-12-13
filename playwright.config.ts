@@ -23,7 +23,7 @@ export default defineConfig({
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: "html",
   webServer: {
-    command: "npm run start",
+    command: "pnpm start",
     reuseExistingServer: !process.env.CI,
     url: baseURL,
   },

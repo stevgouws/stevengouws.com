@@ -1,11 +1,11 @@
-A simple NextJS app at [stevengouws.com](https://stevengouws.com/) for my online and print CV.
+A simple Vite + React app at [stevengouws.com](https://stevengouws.com/) for my online and print CV.
 
 It seemed like an interesting little challenge to see if I could get it to look pretty similar printed or online, so that I don't have to maintain my CV in two places.
 
 ### Dev
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 ### Tests
@@ -15,11 +15,11 @@ Since there isn't much functionality to test, I opted for simple visual regressi
 #### Visual Regression
 
 ```bash
-npm run test-visual
+pnpm test-visual
 ```
 
 #### E2E
 
 ```bash
-npm run test
+pnpm test
 ```
